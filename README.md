@@ -159,12 +159,26 @@ My immediate professional focus is **Data Analytics**—cleaning messy datasets,
 
 ## Experience &amp; Learning Journey
 
-- **ISMO Offshore — Tétouan, Morocco** *(Expected Graduation: June 2027)*
-  Artificial Intelligence student building a strong foundation in programming, statistics, data analysis, and machine learning.
-- **1337 Coding School — Morocco** *(Pooler)*
-  Intensive peer-to-peer coding challenges in C, strengthening algorithmic thinking, debugging, and collaborative problem-solving.
-- **Collaborative &amp; Project-Based Learning**
-  Applying Git/GitHub workflows, modular code organization, and real-world datasets to bridge theory and practice.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="https://img.shields.io/badge/ISMO_Offshore-Tétouan-00D9FF?style=for-the-badge&labelColor=0D1117" alt="ISMO Offshore" />
+      </p>
+      <p><strong>ISMO Offshore — Tétouan, Morocco</strong> <em>(Expected Graduation: June 2027)</em></p>
+      <p>Artificial Intelligence student building a strong foundation in programming, statistics, data analysis, and machine learning.</p>
+    </td>
+    <td width="50%" valign="top">
+      <p align="center">
+        <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/1337_Logo.svg" height="36" alt="1337 Coding School" />
+      </p>
+      <p><strong>1337 Coding School — Morocco</strong> <em>(Pooler)</em></p>
+      <p>Intensive peer-to-peer coding challenges in C, strengthening algorithmic thinking, debugging, and collaborative problem-solving.</p>
+    </td>
+  </tr>
+</table>
+
+- **Collaborative &amp; Project-Based Learning:** Applying Git/GitHub workflows, modular code organization, and real-world datasets to bridge theory and practice.
 
 ---
 
