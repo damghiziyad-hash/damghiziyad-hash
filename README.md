@@ -1,158 +1,208 @@
-# 👋 Hi, I'm Ziyad Damghi
+<div align="center">
 
-### 🎓 Artificial Intelligence Student | 📊 Aspiring Data Analyst | 🤖 AI & Machine Learning Enthusiast
+<!-- HERO SECTION -->
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2540,100:00d9ff&height=200&section=header&text=Ziyad%20Damghi&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Artificial%20Intelligence%20Student%20%7C%20Aspiring%20Data%20Analyst%20%7C%20ML%20Enthusiast&descSize=16&descAlignY=62&descColor=00d9ff&animation=fadeIn" width="100%" alt="Ziyad Damghi Banner" />
 
-<p align="center">
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=22&duration=3000&pause=1000&color=00D9FF&center=true&vCenter=true&width=650&lines=Turning+Data+into+Insights+%F0%9F%93%8A;Building+Intelligent+Solutions+%F0%9F%A4%96;Learning+by+Building+%F0%9F%9A%80" alt="Typing SVG" />
-</p>
+<br />
 
+<a href="https://git.io/typing-svg">
+  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=3200&pause=1000&color=00D9FF&center=true&vCenter=true&width=680&lines=Turning+Raw+Data+into+Actionable+Insights;Building+Clean+Pipelines+%26+Analytical+Models;AI+Student+at+ISMO+Offshore+%7C+1337+Coding+School+Pooler" alt="Typing SVG" />
+</a>
 
----
-
-## 🚀 About Me
-
-🎓 I'm an Artificial Intelligence student at **ISMO Offshore, Tétouan, Morocco**.
-
-💻 I'm also a **Pooler at 1337 Coding School**, developing my programming, problem-solving, and collaborative skills through hands-on projects.
-
-📊 I'm passionate about data analysis, discovering insights hidden in data, and using technology to solve real-world problems.
-
-🤖 I'm exploring Machine Learning and AI while strengthening my foundations in Python, SQL, statistics, and software development.
-
-- 🔭 **Currently working on:** Data cleaning, exploratory data analysis, and SQL projects.
-- 🌱 **Currently learning:** Machine Learning, statistics, and data visualization.
-- 🧩 **Problem solving:** C programming, algorithms, and collaborative coding.
-- 🎯 **Career goal:** Become a skilled Data Analyst and grow towards Data Science and AI.
-- 📍 **Location:** Tétouan, Morocco.
-- 📫 **Email:** [damghiziyad@gmail.com](mailto:damghiziyad@gmail.com)
-
----
-
-## 🎓 Education
-
-### 🧠 ISMO Offshore — Tétouan, Morocco
-**Artificial Intelligence**
-
-Building a foundation in programming, data analysis, and artificial intelligence.
-
-### 💻 1337 Coding School — Morocco
-**Pooler**
-
-Developing practical programming skills through intensive coding challenges, peer learning, problem-solving, and project-based learning.
-
----
-
-## 🛠️ Tech Stack
-
-### 🐍 Programming Languages
+<br />
 
 <p>
-  <img src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white" alt="Python"/>
-  <img src="https://img.shields.io/badge/SQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="SQL"/>
-  <img src="https://img.shields.io/badge/C-A8B9CC?style=for-the-badge&logo=c&logoColor=black" alt="C"/>
+  <strong>Tétouan, Morocco</strong> · Expected Graduation: <strong>June 2027</strong>
 </p>
-
-### 📊 Data Analysis & Data Science
-
-<p>
-  <img src="https://img.shields.io/badge/Pandas-150458?style=for-the-badge&logo=pandas&logoColor=white" alt="Pandas"/>
-  <img src="https://img.shields.io/badge/NumPy-013243?style=for-the-badge&logo=numpy&logoColor=white" alt="NumPy"/>
-  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=for-the-badge&logo=plotly&logoColor=white" alt="Matplotlib"/>
-  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=for-the-badge&logo=scikitlearn&logoColor=white" alt="Scikit-learn"/>
-</p>
-
-### 🗄️ Databases
-
-<p>
-  <img src="https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white" alt="MySQL"/>
-</p>
-
-### ⚙️ Tools & Environment
-
-<p>
-  <img src="https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white" alt="Git"/>
-  <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
-  <img src="https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white" alt="Jupyter"/>
-  <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code"/>
-  <img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux"/>
-</p>
-
----
-
-## 📂 Featured Projects
-
-### 📊 HR Data Cleaning & Analysis
-**Python · Pandas · NumPy · Scikit-learn**
-
-- Cleaning and preparing HR datasets.
-- Exploring employee demographics, salaries, performance, and satisfaction.
-- Applying K-Means clustering to explore employee groups.
-
-### 🛒 Retail Sales Analysis
-**SQL · MySQL**
-
-- Designing a relational database for retail sales analysis.
-- Organizing customers, products, stores, dates, and sales.
-- Practicing joins, aggregations, and analytical queries.
-
-### 🎙️ MYOWNALEXA — Voice Assistant
-**Python · Ubuntu · Gemini AI**
-
-- Contributing to a voice assistant that interacts with the operating system.
-- Working on Python tools for executing system actions.
-- Collaborating through Git and GitHub.
-
----
-
-## 📚 Currently Learning
-
-- 📈 Exploratory Data Analysis (EDA)
-- 🧮 Statistics for Data Analysis
-- 🗃️ Advanced SQL queries
-- 🤖 Machine Learning fundamentals
-- 📊 Data visualization and dashboards
-- 💻 Algorithms and problem-solving with C
-
----
-
-## 🎯 My Goals
-
-- Build a strong portfolio of real-world data projects.
-- Improve my SQL, Python, and data visualization skills.
-- Gain practical experience through a Data Analyst internship.
-- Develop reliable and useful AI-powered applications.
-- Grow towards a career in Data Science and Artificial Intelligence.
-
----
-
-## 📊 GitHub Overview
-
-<p align="center">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=damghiziyad-hash&show_icons=true&theme=tokyonight&hide_border=true&rank_icon=github" alt="GitHub statistics"/>
-  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damghiziyad-hash&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages"/>
-</p>
-
-<p align="center">
-  <img src="https://streak-stats.demolab.com?user=damghiziyad-hash&theme=tokyonight&hide_border=true" alt="GitHub streak"/>
-</p>
-
----
-
-## 🤝 Let's Connect
 
 <p>
   <a href="mailto:damghiziyad@gmail.com">
-    <img src="https://img.shields.io/badge/Email-D14836?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
+    <img src="https://img.shields.io/badge/Email-damghiziyad%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
   </a>
   <a href="https://github.com/damghiziyad-hash">
-    <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub"/>
+    <img src="https://img.shields.io/badge/GitHub-damghiziyad--hash-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
   </a>
 </p>
 
-<p align="center">
-  <i>"Turning data into insights, code into solutions, and curiosity into innovation."</i>
+</div>
+
+---
+
+## About Me
+
+I am an **Artificial Intelligence student** at **ISMO Offshore** (Tétouan, Morocco, graduating June 2027) and a **Pooler at 1337 Coding School**, where I sharpened my algorithmic thinking, C programming, and collaborative problem-solving.
+
+My immediate professional focus is **Data Analytics**—cleaning messy datasets, uncovering patterns through Exploratory Data Analysis (EDA), and querying relational databases—while steadily building toward **Data Science and Machine Learning**.
+
+- **Core Focus:** Data Cleaning, Exploratory Data Analysis, SQL Analytics, and Statistical Modeling
+- **Long-Term Direction:** Machine Learning & Intelligent Applications
+- **Availability:** Seeking a **Data Analyst Internship** and real-world analytical projects
+
+---
+
+## Technical Skills
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h3>Programming &amp; Databases</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=python,c,mysql,postgres&theme=dark" alt="Python, C, MySQL, PostgreSQL" />
+      </p>
+      <ul>
+        <li><strong>Languages:</strong> Python, SQL, C</li>
+        <li><strong>Databases:</strong> MySQL, PostgreSQL</li>
+      </ul>
+    </td>
+    <td width="50%" valign="top">
+      <h3>Development &amp; Workflow</h3>
+      <p>
+        <img src="https://skillicons.dev/icons?i=git,github,vscode,linux,ubuntu&theme=dark" alt="Git, GitHub, VS Code, Linux, Ubuntu" />
+      </p>
+      <ul>
+        <li><strong>Tools:</strong> Git, GitHub, Jupyter Notebook, VS Code</li>
+        <li><strong>Environment:</strong> Linux, Ubuntu</li>
+      </ul>
+    </td>
+  </tr>
+</table>
+
+### Data Analysis, Machine Learning &amp; Statistics
+
+<p>
+  <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" alt="Pandas" />
+  <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" alt="NumPy" />
+  <img src="https://img.shields.io/badge/Matplotlib-11557C?style=flat-square&logo=python&logoColor=white" alt="Matplotlib" />
+  <img src="https://img.shields.io/badge/Scikit--Learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white" alt="Scikit-learn" />
+  <img src="https://img.shields.io/badge/SQLAlchemy-D71F00?style=flat-square&logo=sqlalchemy&logoColor=white" alt="SQLAlchemy" />
+  <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" alt="Jupyter Notebook" />
 </p>
 
-<p align="center">
-  ⭐ Thanks for visiting my profile! Feel free to explore my repositories.
+- **Data Analysis:** Data Cleaning, Data Preprocessing, Exploratory Data Analysis (EDA), Missing Value Treatment, Outlier Detection, Statistical Analysis
+- **Machine Learning:** Scikit-learn, K-Means Clustering, Regression Fundamentals, Feature Engineering, Data Imputation
+- **Statistics:** Descriptive Statistics, Probability Fundamentals, Statistical Modeling, GLM (Poisson &amp; Gamma)
+
+---
+
+## Featured Projects
+
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/damghiziyad-hash/morocco-unemployment-analysis">Morocco Unemployment Analysis (2017–2025)</a></h4>
+      <p><em>Status: Completed · Official HCP Data</em></p>
+      <p>Exploratory data analysis of unemployment rates across Moroccan regions, provinces, and urban/rural environments using official High Commission for Planning (HCP) datasets.</p>
+      <ul>
+        <li>Outlier detection, median-based &amp; ML-based missing-value imputation</li>
+        <li>Regional comparisons and multi-year trend visualizations</li>
+      </ul>
+      <p><strong>Stack:</strong> Python · Pandas · NumPy · Scikit-learn · Matplotlib · Jupyter</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/damghiziyad-hash/IMDB-MOVIES">IMDb Movies Analysis &amp; Selection</a></h4>
+      <p><em>Status: Ongoing · Collaborative (with Youssef Gharbaoui)</em></p>
+      <p>Large-scale IMDb dataset analysis to help a streaming platform select the top 100 movies to license under a constrained acquisition budget.</p>
+      <ul>
+        <li>Multi-CSV integration into MySQL via SQLAlchemy</li>
+        <li>Collaborative GitHub workflow, automated testing with <code>pytest</code> &amp; GitHub Actions</li>
+      </ul>
+      <p><strong>Stack:</strong> Python · Pandas · SQLAlchemy · MySQL · pytest · GitHub Actions</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/damghiziyad-hash/nettoyage-donnees-rh">HR Data Cleaning &amp; Analysis</a></h4>
+      <p><em>Status: Completed</em></p>
+      <p>End-to-end HR analytics project cleaning employee records and uncovering patterns across demographics, compensation, performance, and satisfaction.</p>
+      <ul>
+        <li>Data preprocessing, missing-value &amp; outlier handling</li>
+        <li>K-Means clustering to explore distinct employee segments</li>
+      </ul>
+      <p><strong>Stack:</strong> Python · Pandas · NumPy · Scikit-learn</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/damghiziyad-hash/Analyse-de-performance-tudiants-">Data Cleaning &amp; Preprocessing with Pandas</a></h4>
+      <p><em>Status: Completed</em></p>
+      <p>Structured data preparation pipeline focused on transforming raw student performance datasets into analysis-ready tables.</p>
+      <ul>
+        <li>Duplicate removal, data type corrections, and outlier detection</li>
+        <li>Categorical encoding, normalization, and statistical imputation</li>
+      </ul>
+      <p><strong>Stack:</strong> Python · Pandas · NumPy</p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <h4><a href="https://github.com/damghiziyad-hash/Analyse-des-commandes-et-des-messages-clients-de-MarocShop">Retail Sales &amp; Orders Analysis</a></h4>
+      <p><em>Status: Completed</em></p>
+      <p>SQL-driven analytical project organizing retail sales, customers, products, stores, and dates into a relational schema to extract business insights.</p>
+      <ul>
+        <li>Relational database design and multi-table SQL joins</li>
+        <li>Aggregations and analytical queries for sales performance</li>
+      </ul>
+      <p><strong>Stack:</strong> SQL · MySQL</p>
+    </td>
+    <td width="50%" valign="top">
+      <h4>L'Atelier du Livre — Online Bookstore</h4>
+      <p><em>Status: In Development (Local)</em></p>
+      <p>A French-language online bookstore marketplace where users can discover, buy, and sell books.</p>
+      <ul>
+        <li>Book catalogue, search, categories, and Google Books / Open Library metadata</li>
+        <li>User authentication, email verification, and order management</li>
+      </ul>
+      <p><strong>Stack:</strong> Python · Django · PostgreSQL · HTML/CSS/JS</p>
+    </td>
+  </tr>
+</table>
+
+---
+
+## Experience &amp; Learning Journey
+
+- **ISMO Offshore — Tétouan, Morocco** *(Expected Graduation: June 2027)*
+  Artificial Intelligence student building a strong foundation in programming, statistics, data analysis, and machine learning.
+- **1337 Coding School — Morocco** *(Pooler)*
+  Intensive peer-to-peer coding challenges in C, strengthening algorithmic thinking, debugging, and collaborative problem-solving.
+- **Collaborative &amp; Project-Based Learning**
+  Applying Git/GitHub workflows, modular code organization, and real-world datasets to bridge theory and practice.
+
+---
+
+## Currently Learning
+
+- **Advanced SQL** — Window functions, CTEs, and query optimization
+- **Data Visualization &amp; BI** — Power BI dashboards and storytelling with data
+- **Statistics &amp; Machine Learning** — Hypothesis testing, GLMs, and supervised/unsupervised models
+- **AI &amp; Generative AI** — Fundamentals of modern AI systems and intelligent applications
+
+---
+
+## GitHub Analytics
+
+<div align="center">
+  <img height="165" src="https://github-readme-stats.vercel.app/api?username=damghiziyad-hash&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF&icon_color=00D9FF&rank_icon=github" alt="Ziyad Damghi GitHub Stats" />
+  <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damghiziyad-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" alt="Top Languages" />
+</div>
+
+<div align="center">
+  <img src="https://streak-stats.demolab.com?user=damghiziyad-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="GitHub Streak" />
+</div>
+
+---
+
+## Career Goals &amp; Let's Connect
+
+I am actively looking for a **Data Analyst internship** where I can contribute to real-world data pipelines, exploratory analysis, and business reporting while growing toward **Data Science** and **Artificial Intelligence**.
+
+<p>
+  <a href="mailto:damghiziyad@gmail.com">
+    <img src="https://img.shields.io/badge/Email-damghiziyad%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email" />
+  </a>
+  <a href="https://github.com/damghiziyad-hash">
+    <img src="https://img.shields.io/badge/GitHub-damghiziyad--hash-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub" />
+  </a>
 </p>
+
+<div align="center">
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d1117,50:0a2540,100:00d9ff&height=90&section=footer" width="100%" alt="Footer Banner" />
+</div>
