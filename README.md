@@ -47,10 +47,10 @@ My immediate professional focus is **Data Analytics**—cleaning messy datasets,
     <td width="50%" valign="top">
       <h3>Programming &amp; Databases</h3>
       <p>
-        <img src="https://skillicons.dev/icons?i=python,c,mysql,postgres&theme=dark" alt="Python, C, MySQL, PostgreSQL" />
+        <img src="https://skillicons.dev/icons?i=python,c,r,mysql,postgres&theme=dark" alt="Python, C, R, MySQL, PostgreSQL" />
       </p>
       <ul>
-        <li><strong>Languages:</strong> Python, SQL, C</li>
+        <li><strong>Languages:</strong> Python, SQL, C, R</li>
         <li><strong>Databases:</strong> MySQL, PostgreSQL</li>
       </ul>
     </td>
