@@ -170,7 +170,7 @@ My immediate professional focus is **Data Analytics**—cleaning messy datasets,
     </td>
     <td width="50%" valign="top">
       <p align="center">
-        <img src="https://upload.wikimedia.org/wikipedia/commons/9/95/1337_Logo.svg" height="36" alt="1337 Coding School" />
+        <img src="https://img.shields.io/badge/1337_Coding_School-Morocco-00D9FF?style=for-the-badge&logo=42&logoColor=white&labelColor=0D1117" alt="1337 Coding School" />
       </p>
       <p><strong>1337 Coding School — Morocco</strong> <em>(Pooler)</em></p>
       <p>Intensive peer-to-peer coding challenges in C, strengthening algorithmic thinking, debugging, and collaborative problem-solving.</p>
