@@ -22,7 +22,7 @@ I am an **Artificial Intelligence student** at **ISMO Offshore** (Tétouan, Moro
 My immediate professional focus is **Data Analytics**: cleaning messy datasets, uncovering patterns through Exploratory Data Analysis (EDA), and querying relational databases, while steadily building toward **Data Science and Machine Learning**.
 
 - 🎯 **Core Focus:** Data Cleaning, Exploratory Data Analysis, SQL Analytics, and Statistical Modeling
-- 🧭 **Long-Term Direction:** Machine Learning &amp; Intelligent Applications
+- 🧭 **Long-Term Direction:** Machine Learning & Intelligent Applications
 - 🤝 **Availability:** Seeking a **Data Analyst Internship** and real-world analytical projects
 
 ### ⚙️ How I Work With Data
@@ -43,11 +43,11 @@ My immediate professional focus is **Data Analytics**: cleaning messy datasets, 
 
 | Domain | Skills |
 |---|---|
-| 💻 Languages &amp; Databases | Python, SQL, C, R · MySQL, PostgreSQL |
+| 💻 Languages & Databases | Python, SQL, C, R · MySQL, PostgreSQL |
 | 📊 Data Analysis | Data Cleaning, Preprocessing, EDA, Missing Value Treatment, Outlier Detection, Statistical Analysis |
 | 🤖 Machine Learning | Scikit-learn, K-Means Clustering, Regression Fundamentals, Feature Engineering, Data Imputation |
-| 📐 Statistics | Descriptive Statistics, Probability Fundamentals, Statistical Modeling, GLM (Poisson &amp; Gamma) |
-| 🔧 Tools &amp; Environment | Git, GitHub, Jupyter Notebook, VS Code · Linux, Ubuntu |
+| 📐 Statistics | Descriptive Statistics, Probability Fundamentals, Statistical Modeling, GLM (Poisson & Gamma) |
+| 🔧 Tools & Environment | Git, GitHub, Jupyter Notebook, VS Code · Linux, Ubuntu |
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
@@ -114,15 +114,15 @@ flowchart LR
 ```
 
 - **ISMO Offshore, Tétouan:** strong foundation in programming, statistics, data analysis, and machine learning.
-- **1337 Coding School:** intensive peer-to-peer coding challenges in C, algorithmic thinking and debugging.
-- **Project-Based Learning:** Git/GitHub workflows, modular code, and real-world datasets.
+- **1337 Coding School:** intensive peer-to-peer coding challenges in C, algorithmic thinking, and debugging.
+- **Project-Based Learning:** hands-on experience with Git/GitHub workflows, modular code, and real-world datasets.
 
 ## 🌱 Currently Learning
 
 - **Advanced SQL:** window functions, CTEs, and query optimization
 - **Data Visualization:** storytelling with data
-- **Statistics &amp; Machine Learning:** hypothesis testing, GLMs, supervised/unsupervised models
-- **AI &amp; Generative AI:** fundamentals of modern AI systems and intelligent applications
+- **Statistics & Machine Learning:** hypothesis testing, GLMs, supervised/unsupervised models
+- **AI & Generative AI:** fundamentals of modern AI systems and intelligent applications
 
 <img src="assets/divider.svg" width="100%" alt=""/>
 
