@@ -35,8 +35,6 @@ My immediate professional focus is **Data Analytics**: cleaning messy datasets, 
 
 <div align="center">
 
-<img src="assets/skills.svg" width="100%" alt="Python, SQL, C, R, MySQL, PostgreSQL, Pandas, NumPy, Scikit-learn, Matplotlib, Seaborn, SQLAlchemy, Jupyter, Git, GitHub, VS Code, Linux, Ubuntu"/>
-
 <img src="https://skillicons.dev/icons?i=python,c,r,mysql,postgres,sklearn,git,github,vscode,linux,ubuntu&theme=dark" alt="Tech icons"/>
 
 </div>
@@ -134,10 +132,6 @@ flowchart LR
 <img height="165" src="https://github-readme-stats.vercel.app/api/top-langs/?username=damghiziyad-hash&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=00D9FF" alt="Top languages"/>
 
 <img src="https://streak-stats.demolab.com?user=damghiziyad-hash&theme=tokyonight&hide_border=true&background=0D1117&ring=00D9FF&fire=00D9FF&currStreakLabel=00D9FF" alt="Streak"/>
-
-### 🐍 Watch the snake eat my contributions
-
-<img src="https://raw.githubusercontent.com/damghiziyad-hash/damghiziyad-hash/output/snake.svg" width="100%" alt="Contribution snake"/>
 
 </div>
 
