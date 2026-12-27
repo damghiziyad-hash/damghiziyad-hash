@@ -9,11 +9,9 @@
 <a href="mailto:damghiziyad@gmail.com"><img src="https://img.shields.io/badge/Email-damghiziyad%40gmail.com-00D9FF?style=for-the-badge&logo=gmail&logoColor=white&labelColor=0D1117" alt="Email"/></a>
 <a href="https://github.com/damghiziyad-hash"><img src="https://img.shields.io/badge/GitHub-damghiziyad--hash-00D9FF?style=for-the-badge&logo=github&logoColor=white&labelColor=0D1117" alt="GitHub"/></a>
 
-<img src="assets/terminal.svg" width="100%" alt="Terminal introduction"/>
-
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 👋 About Me
 
@@ -27,9 +25,12 @@ My immediate professional focus is **Data Analytics**: cleaning messy datasets, 
 
 ### ⚙️ How I Work With Data
 
-<img src="assets/pipeline.svg" width="100%" alt="Collect, clean, explore, model, insight"/>
+```mermaid
+flowchart LR
+    A["1. Collection<br/><i>Raw Data & SQL</i>"] --> B["2. Cleaning<br/><i>Preprocessing & Quality</i>"] --> C["3. Exploration<br/><i>EDA & Visualization</i>"] --> D["4. Modeling<br/><i>Statistics & ML</i>"] --> E["5. Insights<br/><i>Decision Support</i>"]
+```
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🧰 Technical Skills
 
@@ -47,7 +48,7 @@ My immediate professional focus is **Data Analytics**: cleaning messy datasets, 
 | 📐 Statistics | Descriptive Statistics, Probability Fundamentals, Statistical Modeling, GLM (Poisson & Gamma) |
 | 🔧 Tools & Environment | Git, GitHub, Jupyter Notebook, VS Code · Linux, Ubuntu |
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🚀 Featured Projects
 
@@ -102,7 +103,7 @@ My immediate professional focus is **Data Analytics**: cleaning messy datasets, 
 </tr>
 </table>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🗺️ Learning Journey
 
@@ -122,7 +123,7 @@ flowchart LR
 - **Statistics & Machine Learning:** hypothesis testing, GLMs, supervised/unsupervised models
 - **AI & Generative AI:** fundamentals of modern AI systems and intelligent applications
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 📈 GitHub Analytics
 
@@ -135,7 +136,7 @@ flowchart LR
 
 </div>
 
-<img src="assets/divider.svg" width="100%" alt=""/>
+---
 
 ## 🤝 Let's Connect
 
