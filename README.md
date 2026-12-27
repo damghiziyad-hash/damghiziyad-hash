@@ -93,14 +93,7 @@ flowchart LR
 <ul><li>Relational database design and multi-table SQL joins</li><li>Aggregations and analytical queries for sales performance</li></ul>
 <p><code>SQL · MySQL</code></p>
 </td>
-<td width="50%" valign="top">
-<h4>📚 L'Atelier du Livre — Online Bookstore</h4>
-<p><em>🛠️ In Development (Local)</em></p>
-<p>A French-language online bookstore marketplace where users can discover, buy, and sell books.</p>
-<ul><li>Book catalogue, search, categories, and Google Books / Open Library metadata</li><li>User authentication, email verification, and order management</li></ul>
-<p><code>Python · Django · PostgreSQL · HTML/CSS/JS</code></p>
-</td>
-</tr>
+
 </table>
 
 ---
