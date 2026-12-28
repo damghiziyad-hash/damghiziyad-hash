@@ -23,14 +23,6 @@ My immediate professional focus is **Data Analytics**: cleaning messy datasets, 
 - 🧭 **Long-Term Direction:** Machine Learning & Intelligent Applications
 - 🤝 **Availability:** Seeking a **Data Analyst Internship** and real-world analytical projects
 
-### ⚙️ How I Work With Data
-
-```mermaid
-flowchart LR
-    A["1. Collection<br/><i>Raw Data & SQL</i>"] --> B["2. Cleaning<br/><i>Preprocessing & Quality</i>"] --> C["3. Exploration<br/><i>EDA & Visualization</i>"] --> D["4. Modeling<br/><i>Statistics & ML</i>"] --> E["5. Insights<br/><i>Decision Support</i>"]
-```
-
----
 
 ## 🧰 Technical Skills
 
@@ -99,11 +91,6 @@ flowchart LR
 ---
 
 ## 🗺️ Learning Journey
-
-```mermaid
-flowchart LR
-    A["🏫 ISMO Offshore<br/>AI Student"] --> B["⚡ 1337 Piscine<br/>Summer 2026"] --> C["🎯 Data Analyst<br/>Internship"] --> D["🤖 Data Science<br/>and AI"]
-```
 
 - **ISMO Offshore, Tétouan:** strong foundation in programming, statistics, data analysis, and machine learning.
 - **1337 Coding School:** intensive peer-to-peer coding challenges in C, algorithmic thinking, and debugging.
